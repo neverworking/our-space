@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+.container-max { @apply max-w-6xl mx-auto px-4; }
+.card { @apply bg-white/80 backdrop-blur rounded-2xl shadow-lg border border-white/40; }
+.section { @apply container-max py-16 md:py-24; }
+.btn { @apply inline-flex items-center gap-2 px-5 py-3 rounded-2xl font-medium shadow transition; }
+.btn-primary { @apply bg-primary text-white hover:brightness-110 active:scale-95; }
+.btn-ghost { @apply bg-white/70 hover:bg-white; }
+.sticky-header { @apply sticky top-0 z-50 bg-cream/85 backdrop-blur border-b border-white/50; }
+.heart { filter: drop-shadow(0 6px 10px rgba(255, 110, 168, .25)); }
